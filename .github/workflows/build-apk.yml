@@ -1,0 +1,16 @@
+
+name: Build Bd Bus Simulator APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Build APK
+        uses: bhawan-kavinda/Web2APK@main
