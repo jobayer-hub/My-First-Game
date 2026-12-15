@@ -9,5 +9,12 @@
   "start_url": "/My-First-Game/",
   "theme_color": "#ffffff",
   "id": "bd-bus-simulator",
-  "lang": "bn"
+  "lang": "bn",
+  "icons": [
+    {
+      "src": "/My-First-Game/launchericon.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
 }
