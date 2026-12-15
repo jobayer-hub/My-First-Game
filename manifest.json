@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Bd Bus Simulator",
+  "orientation": "landscape",
+  "scope": "/My-First-Game/",
+  "short_name": "Bd Bus",
+  "start_url": "/My-First-Game/",
+  "theme_color": "#ffffff",
+  "id": "bd-bus-simulator",
+  "lang": "bn"
+}
