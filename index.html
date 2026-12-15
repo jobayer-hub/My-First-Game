@@ -2136,4 +2136,14 @@ document.head.insertAdjacentHTML('beforeend','<meta name="theme-color" content="
 })();
 </script>
 
-</body></html>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/My-First-Game/sw.js")
+      .then(() => console.log("Offline mode ready"))
+      .catch((error) => console.log(error));
+  });
+}
+</script>
+</body>
+</html></body></html>
